@@ -1,0 +1,5 @@
+print("o","k")
+print("o\nk")
+print("o\\nk")
+print("o\"k\"")
+print("o\tk")
